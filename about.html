@@ -4,17 +4,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary meta -->
   <title>About Us | Planet Green Environmental Consultants</title>
   <meta name="description"
     content="Meet the environmental scientists and regulatory specialists behind Planet Green, delivering field-proven environmental services across the Gulf since 2016.">
-  <link rel="canonical" href="https://www.yourdomain.com/about">
+  <meta name="author" content="Planet Green">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#014936">
+  <link rel="canonical" href="https://pgenv-consult.com/about.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/pgfavicon.png">
+  <link rel="apple-touch-icon" href="assets/images/pgfavicon.png">
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Planet Green">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="About Planet Green">
   <meta property="og:description"
     content="Environmental scientists and regulatory specialists with field-proven experience across the Gulf.">
-  <meta property="og:url" content="https://www.yourdomain.com/about">
+  <meta property="og:url" content="https://pgenv-consult.com/about.html">
+  <meta property="og:image" content="https://pgenv-consult.com/assets/images/environmental-assesment.webp">
+  <meta property="og:image:alt" content="Planet Green environmental assessment and studies">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About Planet Green">
   <meta name="twitter:description"
     content="Environmental scientists and regulatory specialists with field-proven experience across the Gulf.">
+  <meta name="twitter:image" content="https://pgenv-consult.com/assets/images/environmental-assesment.webp">
+
+  <!-- Styles -->
   <link rel="stylesheet" href="./assets/dist/output.css">
 </head>
 
@@ -78,9 +100,9 @@
 
 
   <!-- Hero section -->
-    <section class="relative">
+  <section class="relative">
     <div class="relative min-h-[calc(100svh-96px)] flex flex-col justify-center bg-cover bg-center"
-  style="background-image: url('assets/images/about-hero.webp');">
+      style="background-image: url('assets/images/about-hero.webp');">
       <!-- green gradient: transparent #399D7C (bottom-left) → solid #14372C (top-right) -->
       <div class="absolute inset-0 bg-gradient-to-tr from-[#399D7C]/0 to-[#14372C]"></div>
 
@@ -89,33 +111,14 @@
           class="w-full max-w-[934px] ps-4 py-4 text-white font-sans font-medium text-2xl lg:text-[36px] xl:text-[40px] leading-[1.15] xl:leading-[1.2] tracking-[-0.02em]">
           Environmental expertise for Land, Sea and Everything in Between
         </h1>
+
+        <p class="w-full max-w-[720px] ps-4 font-sans font-normal text-white text-base md:text-lg leading-relaxed">
+          Planet Green provides integrated environmental consultancy and technical services to support sustainable
+          development. Our multidisciplinary capabilities cover environmental assessment, regulatory compliance,
+          marine and terrestrial surveys, environmental modelling, greenhouse gas reporting, and practical
+          mitigation solutions
+        </p>
       </div>
-    </div>
-  </section>
-
-
-  <section class="w-full bg-white">
-    <div class="max-w-[1300px] mx-auto px-5 sm:px-8 md:px-10 lg:px-16 pt-4 pb-12 sm:py-6 md:py-14 lg:py-32">
-
-      <div class="flex flex-row justify-center gap-10">
-
-        <!-- left text -->
-        <div class="w-full lg:w-1/2 flex justify-start">
-          <div class="w-full max-w-[520px]">
-            <p class="font-sans font-medium text-[20px] text-[#014936] text-base md:text-lg leading-[1.35]">
-              Planet Green provides integrated environmental consultancy and technical services to support sustainable
-              development. Our multidisciplinary capabilities cover environmental assessment, regulatory compliance,
-              marine and terrestrial surveys, environmental modelling, greenhouse gas reporting, and practical
-              mitigation solutions
-            </p>
-          </div>
-        </div>
-
-        <!-- right side kept empty so the text stays in the left half on desktop -->
-        <div class="hidden lg:block w-1/2"></div>
-
-      </div>
-
     </div>
   </section>
 
@@ -128,7 +131,7 @@
       <!-- =====================================
          LEFT CONTENT - 40%
     ====================================== -->
-      <div class="w-full lg:w-2/5 bg-white px-8 sm:px-10 md:px-12 lg:px-16 py-6 md:py-20 lg:py-28">
+      <div class="w-full lg:w-2/5 bg-white px-10 py-12 sm:py-6 md:px-12 lg:px-16 md:py-20 lg:py-28">
 
         <h2
           class="font-sans font-medium text-[#014936] text-[28px] sm:text-[30px] md:text-[32px] lg:text-[50px] leading-[1.1]">
@@ -156,7 +159,7 @@
     ====================================== -->
       <div class="w-full lg:w-3/5 bg-primary-dark px-8 sm:px-10 md:px-12 lg:px-16 py-14 md:py-16 lg:py-28">
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-12 md:gap-y-28">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-12 md:gap-y-28 text-center sm:text-left">
 
           <!-- TEAM MEMBER 1 -->
           <div>
@@ -264,9 +267,9 @@
             PhD in Marine Sciences
           </p> -->
           </div>
-           <div>
+          <div>
             <h3 class="font-sans font-medium lg:text-[24px] text-white text-base md:text-lg leading-[1.1]">
-             Fathima Huda
+              Fathima Huda
             </h3>
 
             <p class="mt-1 font-sans font-light text-white lg:text-[15px]  text-[10px] md:text-xs leading-[1.2]">
@@ -290,17 +293,17 @@
 
 
   <!-- green banner -->
-  <section class="bg-primary-light py-12 sm:py-14 md:py-16">
+  <section class="bg-primary-light py-16 md:py-16">
     <div
-      class="max-w-[1600px] mx-auto px-6 md:px-16 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 md:gap-8 lg:gap-4">
+      class="max-w-[1600px] mx-auto px-6 md:px-20 lg:px-24 flex flex-col items-center text-center md:flex-row md:items-center md:text-left md:justify-between gap-6 md:gap-4">
 
       <h2
-        class="font-sans font-medium text-primary-dark text-[26px] sm:text-[24px] md:text-[28px] lg:text-[40px] leading-[1.2] lg:leading-[48px] tracking-[-0.02em] max-w-[700px]">
+        class="font-sans font-medium text-primary-dark text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.02em] max-w-[700px]">
         Empowering businesses towards a sustainable future
       </h2>
 
       <a href="/contact.html"
-        class="inline-flex items-center gap-2 font-sans font-medium text-primary-dark text-base sm:text-lg lg:text-[23px] hover:gap-3 transition-all shrink-0">
+        class="inline-flex items-center gap-2 font-sans font-medium text-primary-dark text-lg md:text-[22px] hover:gap-3 transition-all shrink-0">
         Talk to us <span aria-hidden="true">→</span>
       </a>
 
@@ -384,7 +387,7 @@
             </li>
             <li class="flex items-center gap-2">
               <!-- <img src="assets/images/phone-icon.png" class="h-[24px] w-auto" alt=""> -->
-              <a href="tel:+971503557600"
+              <a href="tel:+966548181978"
                 class="font-sans font-normal text-white text-lg hover:text-primary-light transition-colors">+966
                 54-818-1978</a>
             </li>

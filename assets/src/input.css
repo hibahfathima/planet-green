@@ -99,3 +99,51 @@
   from { opacity: 0; translate: 0 20px; filter: blur(8px); }
   to   { opacity: 1; translate: 0 0; filter: blur(0); }
 }
+/* Our Offerings: show card text only on hover */
+@media (hover: hover) {
+  #offerings-track > div > div {
+    height: auto;
+  }
+
+  #offerings-track p {
+    max-height: 0;
+    margin-top: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, margin-top 0.5s ease, opacity 0.4s ease;
+  }
+
+  #offerings-track > div:hover p {
+    max-height: 10rem;
+    margin-top: 0.5rem;
+    opacity: 1;
+  }
+}
+/* Our Offerings: fill the screen on large screens */
+@media (min-width: 1024px) {
+  section:has(#offerings-track) {
+    height: calc(100svh - 96px); /* screen height minus the sticky header */
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    padding-block: clamp(1.5rem, 5vh, 5rem);
+  }
+
+  section:has(#offerings-track) > div {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #offerings-track {
+    flex: 1;
+    min-height: 0;
+  }
+
+  #offerings-track > div {
+    height: 100%;
+    width: auto;
+  }
+}
