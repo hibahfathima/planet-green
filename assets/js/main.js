@@ -67,3 +67,42 @@ if (closeBtn && mobileMenu) {
   closeBtn.addEventListener('click', closeMobileMenu);
 }
 
+;
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+      !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+
+  var observer = new IntersectionObserver(function (entries) {
+    var order = 0;
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting && entry.boundingClientRect.top > 0) return;
+
+      var el = entry.target;
+      observer.unobserve(el);
+      el.style.opacity = '';
+      el.animate(
+        [
+          { opacity: 0, transform: 'translateY(70px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ],
+        {
+          duration: 1000,
+          delay: order++ * 150,   // one after another
+          easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+          fill: 'backwards'
+        }
+      );
+    });
+  }, { rootMargin: '0px 0px -15% 0px' });
+
+  var items = document.querySelectorAll('[data-reveal]');
+  items.forEach(function (el) {
+    if (el.getBoundingClientRect().top < window.innerHeight) return;
+    el.style.opacity = '0';
+    observer.observe(el);
+  });
+
+  window.addEventListener('beforeprint', function () {
+    items.forEach(function (el) { el.style.opacity = ''; });
+  });
+})();
